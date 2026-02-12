@@ -7,7 +7,7 @@
 GoogleDocumentに具体的なコードが一部載せられています。  
 [アイコン設定＆リリースファイル作成](https://docs.google.com/document/d/1wfpwc52EHGI_zSqsl0afUNTkqf5O-PmneaaVZSfYTK8/edit?tab=t.mniozi60b7or)  
 
-また、windowsのcmdをpowerShellで行継続の記号が違う（cmd: ^ ,powerShell: ` ）ことに注意してください。  
+また、windowsのcmdとpowerShellで行継続の記号が違う（cmd: ^ ,powerShell: ` ）ことに注意してください。  
 本ドキュメントでは、powerShell仕様で書いています。どのみちコマンドを打つときに改行なんてせず一行で書いてしまえば何も考えずに済みます。  
 
 ---
